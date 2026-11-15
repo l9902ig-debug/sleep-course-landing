@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тихий час — курс спокойного сна</title>
+  <meta name="description" content="Тихий час — милый вымышленный курс о том, как наладить сон без насилия над собой.">
+  <meta name="theme-color" content="#2b2740">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Тихий час — на главную">
+      <span class="logo-moon" aria-hidden="true"></span>
+      <span class="logo-text">Тихий час</span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#about">О курсе</a>
+      <a href="#program">Программа</a>
+      <a href="#reviews">Отзывы</a>
+      <a class="nav-cta" href="#signup">Записаться</a>
+    </nav>
+
+    <a class="btn btn-small" href="#signup">Записаться</a>
+
+    <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <span class="hero-badge">Курс спокойного сна · 21 день</span>
+        <h1 id="hero-title">Засыпай легко,<br> а просыпайся счастливой</h1>
+        <p class="hero-sub">
+          Мягкий курс о том, как наладить сон без насилия над собой:
+          маленькие ритуалы, тёплые привычки и никаких «просто ложись раньше».
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#signup">Записаться на курс</a>
+          <a class="btn-ghost" href="#program">Посмотреть программу</a>
+        </div>
+        <p class="hero-note">Первый урок бесплатно · Без спама и будильников в пять утра</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="scene">
+          <div class="stars">
+            <i class="star" style="--x: 12%; --y: 18%; --s: 10px; --d: 0s;"></i>
+            <i class="star" style="--x: 78%; --y: 12%; --s: 8px; --d: 0.8s;"></i>
+            <i class="star" style="--x: 64%; --y: 30%; --s: 12px; --d: 1.6s;"></i>
+            <i class="star" style="--x: 30%; --y: 8%; --s: 7px; --d: 2.1s;"></i>
+            <i class="star" style="--x: 88%; --y: 44%; --s: 9px; --d: 0.4s;"></i>
+            <i class="star" style="--x: 20%; --y: 52%; --s: 6px; --d: 1.2s;"></i>
+          </div>
+
+          <div class="moon">
+            <span class="crater crater-1"></span>
+            <span class="crater crater-2"></span>
+            <span class="crater crater-3"></span>
+          </div>
+
+          <div class="cloud cloud-back"></div>
+          <div class="cloud cloud-front"></div>
+
+          <div class="zzz">
+            <span>z</span><span>z</span><span>z</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <span class="eyebrow">Знакомо?</span>
+        <h2 id="about-title" class="section-title">Узнаёшь себя?</h2>
+        <p class="section-sub">
+          Если хоть что-то из этого про тебя — ты по адресу.
+          Здесь не ругают за поздний отбой, а помогают по-доброму.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-icon icon-lav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="7" y="2.5" width="10" height="19" rx="2.5"></rect>
+              <line x1="10.5" y1="18.5" x2="13.5" y2="18.5"></line>
+            </svg>
+          </span>
+          <h3>Телефон до утра</h3>
+          <p>Засыпаешь с лентой в руках, а утром не помнишь, где он.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5Z"></path>
+            </svg>
+          </span>
+          <h3>Ночные мысли</h3>
+          <p>Стоит лечь — и голова начинает решать все проблемы сразу.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="13" r="7.5"></circle>
+              <path d="M12 9.5V13l2.2 1.6"></path>
+              <path d="M5 3.5 3 5.5"></path>
+              <path d="M19 3.5l2 2"></path>
+            </svg>
+          </span>
+          <h3>Утро разбитое</h3>
+          <p>Будильников пять, а встать всё равно тяжело.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-rose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2"></circle>
+              <path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"></path>
+            </svg>
+          </span>
+          <h3>Вечером бодро</h3>
+          <p>Днём клюёшь носом, а к полуночи вдруг просыпаешься.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="program" aria-labelledby="program-title">
+      <div class="section-head">
+        <span class="eyebrow">5 модулей · 21 день</span>
+        <h2 id="program-title" class="section-title">Программа курса</h2>
+        <p class="section-sub">
+          По одному маленькому шагу в день. Без резких запретов,
+          без чувства вины и без «просто ложись раньше».
+        </p>
+      </div>
+
+      <ol class="modules">
+        <li class="module">
+          <span class="module-num">01</span>
+          <div class="module-body">
+            <h3>Режим без насилия</h3>
+            <p>Находим твой настоящий ритм и учимся ложиться без борьбы.</p>
+          </div>
+          <span class="module-tag">Дни 1–4</span>
+        </li>
+
+        <li class="module">
+          <span class="module-num">02</span>
+          <div class="module-body">
+            <h3>Вечерние ритуалы</h3>
+            <p>Собираем уютную рутину, после которой хочется спать.</p>
+          </div>
+          <span class="module-tag">Дни 5–8</span>
+        </li>
+
+        <li class="module">
+          <span class="module-num">03</span>
+          <div class="module-body">
+            <h3>Свет и гаджеты</h3>
+            <p>Что делать с экранами вечером, чтобы не воевать с собой.</p>
+          </div>
+          <span class="module-tag">Дни 9–12</span>
+        </li>
+
+        <li class="module">
+          <span class="module-num">04</span>
+          <div class="module-body">
+            <h3>Еда и напитки</h3>
+            <p>Кофе, ужин и вода — без фанатизма, но с пользой для сна.</p>
+          </div>
+          <span class="module-tag">Дни 13–16</span>
+        </li>
+
+        <li class="module">
+          <span class="module-num">05</span>
+          <div class="module-body">
+            <h3>Тревожные мысли</h3>
+            <p>Учимся «выключать голову» бережными техниками.</p>
+          </div>
+          <span class="module-tag">Дни 17–21</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section reveal" id="format" aria-labelledby="format-title">
+      <div class="section-head">
+        <span class="eyebrow">Формат</span>
+        <h2 id="format-title" class="section-title">Как проходит курс</h2>
+        <p class="section-sub">
+          Ничего не нужно успевать или сдавать. Просто по чуть-чуть,
+          в своём темпе и с чашкой тёплого какао.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-icon icon-lav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M10 8.5 16 12l-6 3.5Z"></path>
+            </svg>
+          </span>
+          <h3>Короткие уроки</h3>
+          <p>Видео по 7–10 минут — можно смотреть прямо в кровати.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3h9l3 3v15H6z"></path>
+              <path d="M9 9h6M9 13h6M9 17h4"></path>
+            </svg>
+          </span>
+          <h3>Дневник сна</h3>
+          <p>Простой чек-лист на каждый день — отмечай и замечай прогресс.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-rose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 5.5h16v10H10l-5 3.5z"></path>
+              <circle cx="9" cy="10.5" r="1"></circle>
+              <circle cx="12" cy="10.5" r="1"></circle>
+              <circle cx="15" cy="10.5" r="1"></circle>
+            </svg>
+          </span>
+          <h3>Тёплый чат</h3>
+          <p>Поддержка и ответы на вопросы в закрытом чате.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon icon-gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="5" width="16" height="15" rx="2"></rect>
+              <path d="M4 9h16M8 3v4M16 3v4"></path>
+            </svg>
+          </span>
+          <h3>Доступ навсегда</h3>
+          <p>Материалы остаются с тобой — возвращайся, когда удобно.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="teacher" aria-labelledby="teacher-title">
+      <div class="teacher">
+        <div class="teacher-photo" aria-hidden="true">
+          <svg viewBox="0 0 220 220" role="img">
+            <defs>
+              <linearGradient id="tp-bg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4a4275"></stop>
+                <stop offset="1" stop-color="#6a5f97"></stop>
+              </linearGradient>
+              <radialGradient id="tp-glow" cx="50%" cy="35%" r="60%">
+                <stop offset="0" stop-color="#f8e3b3" stop-opacity="0.5"></stop>
+                <stop offset="1" stop-color="#f8e3b3" stop-opacity="0"></stop>
+              </radialGradient>
+            </defs>
+
+            <circle cx="110" cy="110" r="108" fill="url(#tp-bg)"></circle>
+            <circle cx="110" cy="96" r="86" fill="url(#tp-glow)"></circle>
+
+            <circle cx="42" cy="48" r="2.4" fill="#fff7e2"></circle>
+            <circle cx="178" cy="40" r="2" fill="#fff7e2"></circle>
+            <circle cx="190" cy="82" r="1.6" fill="#fff7e2"></circle>
+            <circle cx="30" cy="96" r="1.6" fill="#fff7e2"></circle>
+
+            <path d="M44 208c8-40 40-58 66-58s58 18 66 58Z" fill="#b7a8de"></path>
+            <ellipse cx="110" cy="200" rx="76" ry="20" fill="#f4e9dc"></ellipse>
+
+            <ellipse cx="110" cy="118" rx="56" ry="60" fill="#4a3f63"></ellipse>
+            <ellipse cx="110" cy="124" rx="44" ry="46" fill="#f2d3be"></ellipse>
+            <path d="M64 116c1-32 20-52 46-52s45 20 46 52c-11-15-24-20-46-20s-35 5-46 20Z" fill="#4a3f63"></path>
+
+            <rect x="66" y="106" width="88" height="30" rx="15" fill="#2b2740"></rect>
+            <path d="M66 118h-10M154 118h10" stroke="#2b2740" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M96 121h28" stroke="#6a5f97" stroke-width="3" stroke-linecap="round"></path>
+
+            <circle cx="76" cy="150" r="8" fill="#efc4c0" opacity="0.85"></circle>
+            <circle cx="144" cy="150" r="8" fill="#efc4c0" opacity="0.85"></circle>
+            <path d="M100 156q10 9 20 0" stroke="#b76f68" stroke-width="4" fill="none" stroke-linecap="round"></path>
+          </svg>
+        </div>
+
+        <div class="teacher-text">
+          <span class="eyebrow">Ведущая курса</span>
+          <h2 id="teacher-title" class="section-title">Мира Соловьёва</h2>
+          <p class="teacher-bio">
+            Когда-то сама засыпала под утро и перепробовала все советы из интернета.
+            Теперь мягко, без давления, помогает другим находить свой сон
+            и верит, что забота работает лучше дисциплины.
+          </p>
+          <blockquote class="teacher-quote">
+            «Хороший сон начинается не с будильника, а с разрешения себе отдохнуть.»
+          </blockquote>
+          <span class="fictional-badge">Вымышленный персонаж для портфолио</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="reviews" aria-labelledby="reviews-title">
+      <div class="section-head">
+        <span class="eyebrow">Отзывы</span>
+        <h2 id="reviews-title" class="section-title">Как это было у них</h2>
+        <p class="section-sub">Небольшие истории тех, кто уже попробовал спать по-новому.</p>
+      </div>
+
+      <div class="reviews">
+        <article class="review-card">
+          <span class="stars" aria-label="5 из 5">★★★★★</span>
+          <p class="review-text">«Впервые за год засыпаю без телефона в руках. Оказалось, дело было не в силе воли, а в привычках».</p>
+          <div class="review-author">
+            <span class="avatar avatar-lav" aria-hidden="true">А</span>
+            <span>Аня, 28</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <span class="stars" aria-label="5 из 5">★★★★★</span>
+          <p class="review-text">«Думала, что со мной что-то не так. А тут просто объяснили, как устроен сон, и стало спокойнее».</p>
+          <div class="review-author">
+            <span class="avatar avatar-rose" aria-hidden="true">К</span>
+            <span>Катя, 34</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <span class="stars" aria-label="5 из 5">★★★★★</span>
+          <p class="review-text">«Мягко, без давления и чувства вины. Впервые курс про сон, после которого не хочется себя ругать».</p>
+          <div class="review-author">
+            <span class="avatar avatar-gold" aria-hidden="true">О</span>
+            <span>Оля, 41</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-head">
+        <span class="eyebrow">Тарифы</span>
+        <h2 id="pricing-title" class="section-title">Выбери свой темп</h2>
+        <p class="section-sub">Можно начать бесплатно, а углубиться — когда будет удобно.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Попробовать</h3>
+          <p class="price">0 <span>₽</span></p>
+          <p class="price-note">первый шаг</p>
+          <ul class="price-list">
+            <li>Первый видеоурок</li>
+            <li>Дневник сна на неделю</li>
+            <li>Мини-чек-лист вечера</li>
+          </ul>
+          <a class="btn-ghost" href="#signup">Начать бесплатно</a>
+        </article>
+
+        <article class="price-card price-card-featured">
+          <span class="price-badge">Самый тёплый</span>
+          <h3>Тихий час</h3>
+          <p class="price">2 900 <span>₽</span></p>
+          <p class="price-note">полный курс, 21 день</p>
+          <ul class="price-list">
+            <li>Все 5 модулей</li>
+            <li>Дневник сна и чек-листы</li>
+            <li>Тёплый чат поддержки</li>
+            <li>Доступ навсегда</li>
+          </ul>
+          <a class="btn" href="#signup">Записаться</a>
+        </article>
+
+        <article class="price-card">
+          <h3>Вместе</h3>
+          <p class="price">4 900 <span>₽</span></p>
+          <p class="price-note">курс и личная поддержка</p>
+          <ul class="price-list">
+            <li>Всё из «Тихого часа»</li>
+            <li>Два личных созвона</li>
+            <li>Разбор твоего ритма сна</li>
+          </ul>
+          <a class="btn-ghost" href="#signup">Выбрать</a>
+        </article>
+      </div>
+
+      <p class="pricing-note">Цены и отзывы вымышлены — это учебный проект для портфолио.</p>
+    </section>
+
+    <section class="section reveal" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <span class="eyebrow">Вопросы</span>
+        <h2 id="faq-title" class="section-title">Частые вопросы</h2>
+        <p class="section-sub">Всё, что обычно спрашивают перед стартом.</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Нужно ли ложиться в 22:00?</summary>
+          <p>Нет. Жёсткие рамки редко работают. Вместо этого мы вместе найдём твой естественный ритм и аккуратно его поддержим.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>А если у меня сменный график?</summary>
+          <p>Тоже подойдёт. Курс про мягкие привычки, а не про «правильные часы». Мы подстроим шаги под твой режим.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Сколько времени нужно в день?</summary>
+          <p>Около 10–15 минут: короткий урок и маленькое задание. Всё можно делать прямо с телефона в кровати.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Это заменяет врача?</summary>
+          <p>Нет. Курс помогает с повседневными привычками сна. Если есть серьёзные проблемы со здоровьем, сначала стоит обратиться к специалисту.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Когда старт и сколько длится доступ?</summary>
+          <p>Сразу после записи. Материалы остаются с тобой навсегда, а проходить уроки можно в своём темпе.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section reveal" id="signup" aria-labelledby="signup-title">
+      <div class="signup-card">
+        <div class="signup-text">
+          <span class="eyebrow eyebrow-light">Первый шаг</span>
+          <h2 id="signup-title" class="section-title">Начни спать спокойнее уже на этой неделе</h2>
+          <p>Оставь имя и почту — откроем доступ к первому бесплатному уроку. Без спама, обещаем.</p>
+        </div>
+
+        <form class="signup-form" id="signup-form">
+          <label class="field">
+            <span>Как тебя зовут?</span>
+            <input type="text" name="name" placeholder="Например, Лена" required>
+          </label>
+          <label class="field">
+            <span>Почта</span>
+            <input type="email" name="email" placeholder="lena@example.com" required>
+          </label>
+          <button type="submit" class="btn">Записаться на курс</button>
+          <p class="form-note">Данные используются только для записи на курс.</p>
+          <p class="form-success" hidden>Спасибо! Это учебная форма, поэтому письмо не придёт, но ты молодец.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="logo logo-footer" href="#top">
+        <span class="logo-moon" aria-hidden="true"></span>
+        <span class="logo-text">Тихий час</span>
+      </a>
+      <p class="footer-text">Милый вымышленный курс о спокойном сне. Сделан для портфолио, чтобы показать вёрстку и заботу о деталях.</p>
+      <nav class="footer-nav" aria-label="Ссылки в подвале">
+        <a href="#about">О курсе</a>
+        <a href="#program">Программа</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <p class="footer-copy">© 2026 «Тихий час» · Учебный проект для портфолио</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Вернуться наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="M6 11l6-6 6 6"></path>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
