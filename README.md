@@ -4,8 +4,6 @@
 
 **Живое демо:** https://l9902ig-debug.github.io/sleep-course-landing/
 
-![Лендинг на компьютере](screenshots/desktop.png)
-
 ## Что внутри
 
 - Первый экран с оффером и кнопкой записи.
